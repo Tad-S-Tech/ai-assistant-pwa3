@@ -1,0 +1,1 @@
+function Calendar() { return <div><h2>Kalendarz</h2></div>; } export default Calendar;
